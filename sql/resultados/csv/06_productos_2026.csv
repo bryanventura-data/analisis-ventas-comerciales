@@ -1,0 +1,12 @@
+Categoria,Producto,transacciones,ventas,ganancia,unidades,margen_pct,precio_promedio,part_en_categoria_pct,part_ventas_pct,part_unidades_pct
+Accesorios,Teclado,10,71275.59,38957.64,1285,54.66,55.47,54.31,12.79,42.90
+Accesorios,Mouse,10,42963.63,24426.82,1230,56.85,34.93,32.74,7.71,41.07
+Accesorios,Audífonos Bluetooth,1,12740.33,5988.20,79,47.00,161.27,9.71,2.29,2.64
+Accesorios,Webcam HD,1,4250.30,2124.96,38,50.00,111.85,3.24,0.76,1.27
+Mobiliario,Silla Gamer,9,95507.84,38630.00,162,40.45,589.55,93.67,17.14,5.41
+Mobiliario,Escritorio Ergonómico,1,6456.78,2651.94,9,41.07,717.42,6.33,1.16,0.30
+Redes,Router WiFi 6,0,0.00,0.00,0,,,,0.00,0.00
+Tecnología,Laptop,5,142893.67,36940.52,48,25.85,2976.95,44.09,25.64,1.60
+Tecnología,Laptop Gamer,3,83223.81,24527.96,18,29.47,4623.55,25.68,14.93,0.60
+Tecnología,"Monitor 24""",4,61519.88,20082.22,92,32.64,668.69,18.98,11.04,3.07
+Tecnología,"Tablet 10""",2,36447.22,12909.06,34,35.42,1071.98,11.25,6.54,1.14

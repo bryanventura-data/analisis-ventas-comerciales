@@ -1,0 +1,12 @@
+Producto,Categoria,ventas,part_ventas_pct,part_acumulada_pct,clase_abc
+Laptop,Tecnología,1086000.65,23.13,23.13,A
+Laptop Gamer,Tecnología,656519.14,13.98,37.12,A
+"Tablet 10""",Tecnología,565193.68,12.04,49.15,A
+"Monitor 24""",Tecnología,516041.94,10.99,60.15,A
+Silla Gamer,Mobiliario,476861.95,10.16,70.30,A
+Teclado,Accesorios,317868.28,6.77,77.07,A
+Escritorio Ergonómico,Mobiliario,262995.97,5.60,82.68,A
+Router WiFi 6,Redes,254366.47,5.42,88.09,B
+Mouse,Accesorios,216209.82,4.61,92.70,B
+Audífonos Bluetooth,Accesorios,212582.75,4.53,97.23,B
+Webcam HD,Accesorios,130142.89,2.77,100.00,C

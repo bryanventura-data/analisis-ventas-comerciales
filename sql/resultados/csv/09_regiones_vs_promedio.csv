@@ -1,0 +1,10 @@
+Region,transacciones,ganancia,promedio_regional,diferencia_vs_promedio,posicion,part_ganancia_pct
+Lima,74,312142.56,197334.64,114807.92,Sobre el promedio,17.58
+Norte,75,274725.15,197334.64,77390.51,Sobre el promedio,15.47
+Centro,60,250924.06,197334.64,53589.42,Sobre el promedio,14.13
+Sur,49,198993.11,197334.64,1658.47,Sobre el promedio,11.20
+Oriente,56,194347.84,197334.64,-2986.80,Bajo el promedio,10.94
+Nor-Oriente,45,150035.78,197334.64,-47298.86,Bajo el promedio,8.45
+Norte-Sierra,34,147295.49,197334.64,-50039.15,Bajo el promedio,8.29
+Sur-Andino,34,138983.12,197334.64,-58351.52,Bajo el promedio,7.83
+Costa-Sur,31,108564.65,197334.64,-88769.99,Bajo el promedio,6.11
