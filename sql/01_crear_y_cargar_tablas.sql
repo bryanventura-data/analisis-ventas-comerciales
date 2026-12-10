@@ -1,3 +1,6 @@
+
+SHOW FULL TABLES FROM db_comercial;.
+
 -- =============================================================
 -- 01. Creación de la base de datos y carga del modelo estrella
 -- Fuente: data/processed/*.csv (generados por el notebook)
