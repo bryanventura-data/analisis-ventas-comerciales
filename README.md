@@ -149,11 +149,6 @@ El **margen** es una tasa: divide la ganancia de un segmento entre sus propias v
 - El gráfico de ventas acumuladas usa la versión gratuita de Zebra BI, que muestra su marca de agua.
 - El reporte no está publicado en la web; se comparten las capturas y el archivo `.pbix`.
 
-## Siguientes pasos
-
-- Descomponer la variación de ventas en efecto volumen, precio y mezcla.
-- Analizar el ticket promedio y la frecuencia de compra por región.
-- Publicar el reporte en la web y automatizar la actualización de los datos.
 
 ## Autor
 
