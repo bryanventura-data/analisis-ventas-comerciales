@@ -8,7 +8,7 @@
 
 ## Dashboard en Power BI
 
-Por defecto, el dashboard muestra el último año con datos (enero–mayo de 2026) y lo compara con los mismos meses del año anterior. Los filtros de año y mes recalculan todas las páginas, y una tarjeta en el panel lateral indica el periodo que se está viendo.
+Por defecto, el dashboard muestra el último año con datos (enero–mayo de 2026) y lo compara con los mismos meses del año anterior. Los filtros de año y mes recalculan todas las páginas, y los títulos de Tendencia y Regiones indican el periodo que se compara.
 
 ### 1. Resumen
 
@@ -146,7 +146,7 @@ El **margen** es una tasa: divide la ganancia de un segmento entre sus propias v
 - 2026 solo tiene datos de enero a mayo (46 transacciones). Por eso las comparaciones se hacen con el mismo periodo de 2025, y varios productos y regiones tienen muy pocas ventas en 2026.
 - El análisis describe asociaciones; no prueba las causas de la caída de ventas.
 - Cada región tiene una sola zona, así que el gráfico por zona de la página Regiones repite la información de la tabla por región.
-- El gráfico de ventas acumuladas usa la versión gratuita de Zebra BI, que muestra su marca de agua.
+- El gráfico de ventas acumuladas usa la versión gratuita de Zebra BI, que muestra su marca de agua y un subtítulo automático ("and by") que no se puede quitar.
 - El reporte no está publicado en la web; se comparten las capturas y el archivo `.pbix`.
 
 ## Siguientes pasos
