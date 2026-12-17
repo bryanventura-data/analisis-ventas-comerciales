@@ -1,6 +1,6 @@
 # Análisis de ventas comerciales con SQL y Power BI
 
-¿Por qué bajaron las ventas de 2026 frente al mismo periodo de 2025 y qué categorías, productos y regiones explican el resultado? Analicé **458 transacciones** (enero de 2023 a mayo de 2026) con Python, construí un modelo estrella en MySQL con 12 consultas de análisis y presenté los resultados en un dashboard de Power BI de cuatro páginas. En **enero–mayo de 2026 las ventas bajaron 12.58%** frente a enero–mayo de 2025 (de S/ 637,508.76 a S/ 557,279.05), mientras que **las unidades vendidas subieron 39.56%**: el aumento se concentró en Accesorios, una categoría de precio unitario bajo.
+¿Por qué bajaron las ventas de 2026 frente al mismo periodo de 2025 y qué categorías, productos y regiones explican el resultado? Analicé **458 transacciones** de un dataset simulado (enero de 2023 a mayo de 2026) con Python, construí un modelo estrella en MySQL con 12 consultas de análisis y presenté los resultados en un dashboard de Power BI de cuatro páginas. En **enero–mayo de 2026 las ventas bajaron 12.58%** frente a enero–mayo de 2025 (de S/ 637,508.76 a S/ 557,279.05), mientras que **las unidades vendidas subieron 39.56%**: el aumento se concentró en Accesorios, una categoría de precio unitario bajo.
 
 **Stack:** Python · Pandas · Plotly Express · MySQL · Power BI (Power Query y DAX)
 
@@ -127,7 +127,7 @@ El **margen** es una tasa: divide la ganancia de un segmento entre sus propias v
 
 ## Recomendaciones de negocio
 
-1. **Seguir ventas y ganancia junto con las unidades.** En este periodo, más unidades no significaron más ingresos porque cambió la mezcla de categorías. Un indicador de precio promedio por unidad o de ventas por transacción ayudaría a detectarlo antes.
+1. **Seguir ventas y ganancia junto con las unidades.** En este periodo, las unidades subieron mientras las ventas bajaban, porque el aumento se concentró en productos de precio bajo. Un indicador de precio promedio por unidad o de ventas por transacción ayudaría a detectarlo antes.
 2. **Revisar precio y costo de Laptop.** Combina el mayor peso en ventas con el menor margen del catálogo; conviene comparar su costo unitario y su precio de venta con los de Laptop Gamer y Monitor 24" antes de decidir un ajuste.
 3. **Investigar la ausencia de ventas de Redes en 2026.** Router WiFi 6 representa el 5.42% de las ventas históricas; hay que confirmar si se trata de un problema de stock, de catálogo o de demanda.
 4. **Analizar el margen de Centro.** Es la segunda región por ventas en 2026 y la de menor margen; desglosarla por producto permitiría ver si se debe a la mezcla o a los precios.
@@ -149,6 +149,11 @@ El **margen** es una tasa: divide la ganancia de un segmento entre sus propias v
 - El gráfico de ventas acumuladas usa la versión gratuita de Zebra BI, que muestra su marca de agua.
 - El reporte no está publicado en la web; se comparten las capturas y el archivo `.pbix`.
 
+## Siguientes pasos
+
+- Descomponer la variación de ventas en efecto volumen, precio y mezcla.
+- Analizar el ticket promedio y la frecuencia de compra por región.
+- Publicar el reporte en la web y automatizar la actualización de los datos.
 
 ## Autor
 
